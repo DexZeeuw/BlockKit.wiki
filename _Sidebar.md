@@ -1,0 +1,16 @@
+* [Home](home)
+* [Quickstart](quickstart)
+* **Core Kits**
+  * [ChatKit](chatkit)
+  * [ItemKit](itemkit)
+  * [MenuKit](menukit)
+  * [ConfigKit](configkit)
+  * [TimeKit](timekit)
+* **Extras**
+  * [StringPipeline](stringpipeline)
+  * [PaginationBuilder](paginationbuilder)
+  * [ChatComponentBuilder](chatcomponentbuilder)
+  * [FS-helpers](fs-helpers)
+* [Examples](examples)
+* [Contributing](contributing)
+* [Roadmap](roadmap)
