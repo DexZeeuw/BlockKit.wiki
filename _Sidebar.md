@@ -1,7 +1,7 @@
 * [Home](home)
 * [Quickstart](quickstart)
 * **Core Kits**
-  * [Core](corekits)
+  * [Core](core-kits)
   * [ChatKit](chatkit)
   * [ItemKit](itemkit)
   * [MenuKit](menukit)
