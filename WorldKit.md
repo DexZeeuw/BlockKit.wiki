@@ -77,4 +77,4 @@ Later kun je deze hergebruiken in een builder.
 
 ---
 
-← [Terug naar ItemKit](itemkit) • [Volgende: ConfigKit](configkit)
+← [Terug naar ItemKit](itemkit) • [Volgende: MenuKit](menukit)
