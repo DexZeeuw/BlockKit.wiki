@@ -66,4 +66,4 @@ String tier = NBTUtils.getTag(item, "tier");
 
 ---
 
-← [Terug naar ChatKit](chatkit) • [Volgende: MenuKit](menukit)
+← [Terug naar ChatKit](chatkit) • [Volgende: WorldKit](worldkit)
