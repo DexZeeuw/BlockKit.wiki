@@ -4,6 +4,7 @@
   * [Core](core-kits)
   * [ChatKit](chatkit)
   * [ItemKit](itemkit)
+  * [WorldKit](worldkit)
   * [MenuKit](menukit)
   * [ConfigKit](configkit)
   * [TimeKit](timekit)
