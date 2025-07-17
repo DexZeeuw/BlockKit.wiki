@@ -26,4 +26,6 @@ Sinds versie `v1.0.1` stel je de `ChatConfig` pas na `BlockKit.init(plugin)` in,
 Klaar om te beginnen?  
 → Ga naar de [Quickstart](quickstart) pagina.
 
+---
+
 🤖 Bekijk ook de [Core Kits](core-kits) voor `ItemBuilder`, `MenuKit`, `ConfigKit` en `TimeService` — of duik direct in [ChatKit](chatkit) voor kleurgradaties, hover/click events en multiline-support.
