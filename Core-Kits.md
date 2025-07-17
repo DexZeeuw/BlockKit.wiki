@@ -10,6 +10,9 @@ Dit zijn de “core” modules van BlockKit: grondleggers van de API en de imple
 - 🧱 [ItemKit](itemkit)  
   Fluent builder voor `ItemStack` met naam, lore, enchantments, NBT-tags en custom model data.
 
+- 🌍 [WorldKit](worldkit)  
+  Creëer, beheer en verwijder werelden met een fluente DSL (`WorldBuilder`) en presets voor tijd, weer, gamerules en teleportatie. Ideaal voor minigames, sandboxing en dynamische arena's.
+
 - 📋 [MenuKit](menukit)  
   Bouw interactieve inventories (GUI’s) met click-handlers en een centraal `MenuManager`.
 
