@@ -24,7 +24,7 @@ BlockKit.getListenerService().register(new JoinListener());
 ## ✨ Fluente lambda-registratie
 
 ```java
-BlockKit.listenerRegistrar()
+BlockKit.listenerRegister()
     .on(PlayerJoinEvent.class, event ->
         event.getPlayer().sendMessage("Welkom met de DSL!"))
     .on(PlayerQuitEvent.class, event ->
