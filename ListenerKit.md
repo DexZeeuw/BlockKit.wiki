@@ -49,9 +49,9 @@ BlockKit.listenerRegister()
 | Component                       | Beschrijving                                      |
 |---------------------------------|---------------------------------------------------|
 | ListenerService                 | Registreert en unregistreert Listener-instanties  |
-| ListenerRegistrar               | Fluent builder voor lambda-eventhandlers          |
+| listenerRegister                | Fluent builder voor lambda-eventhandlers          |
 | BlockKit.getListenerService()   | Haal de ListenerService op                        |
-| BlockKit.listenerRegistrar()    | Shortcut voor een nieuwe ListenerRegistrar        |
+| BlockKit.listenerRegister()     | Shortcut voor een nieuwe listenerRegister         |
 
 ---
 
