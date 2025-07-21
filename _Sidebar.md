@@ -1,15 +1,14 @@
 * [Home](home)
 * [Quickstart](quickstart)
-* **Core Kits**
-  * [Core](core-kits)
+* [**Core Kits**](corekits)
   * [ChatKit](chatkit)
   * [ItemKit](itemkit)
   * [WorldKit](worldkit)
+  * [ListenerKit](listenerkit)
   * [MenuKit](menukit)
   * [ConfigKit](configkit)
   * [TimeKit](timekit)
-* **Extras**
-  * [Extras](extras)
+* [**Extras**](Extras)
   * [StringPipeline](stringpipeline)
   * [PaginationBuilder](paginationbuilder)
   * [ChatComponentBuilder](chatcomponentbuilder)
