@@ -13,6 +13,9 @@ Dit zijn de “core” modules van BlockKit: grondleggers van de API en de imple
 - 🌍 [WorldKit](worldkit)  
   Creëer, beheer en verwijder werelden met een fluente DSL (`WorldBuilder`) en presets voor tijd, weer, gamerules en teleportatie. Ideaal voor minigames, sandboxing en dynamische arena's.
 
+- 🎧 [ListenerKit](listenerkit)  
+  Centraal registreren en beheren van Bukkit–listeners via een fluente API en lambda–handlers.
+
 - 📋 [MenuKit](menukit)  
   Bouw interactieve inventories (GUI’s) met click-handlers en een centraal `MenuManager`.
 
